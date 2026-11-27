@@ -14,22 +14,6 @@
   ],
   "matched_variants_count": 10,
   "brands": {
-    "FIAT": [
-      "SID208"
-    ],
-    "FORD": [
-      "SID208",
-      "SID209-211"
-    ],
-    "LAND ROVER": [
-      "SID208"
-    ],
-    "JAGUAR": [
-      "SID208"
-    ],
-    "MAZDA": [
-      "SID208"
-    ],
     "PEUGEOT": [
       "SID208",
       "SID209-211"
@@ -38,6 +22,22 @@
       "SID208"
     ],
     "DS": [
+      "SID208"
+    ],
+    "FIAT": [
+      "SID208"
+    ],
+    "FORD": [
+      "SID208",
+      "SID209-211"
+    ],
+    "JAGUAR": [
+      "SID208"
+    ],
+    "LAND ROVER": [
+      "SID208"
+    ],
+    "MAZDA": [
       "SID208"
     ]
   }
